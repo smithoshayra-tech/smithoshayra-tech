@@ -2,7 +2,7 @@
 
 <p align="center"><img src="https://github.com/smithoshayra-tech/smithoshayra-tech/raw/main/assets/stats.svg" alt="6 end-to-end projects, public data, caveats stated beside each result, M.S. December 2026" width="100%"></p>
 
-I take a public dataset, ask one question a team would actually ask, and answer it in SQL and Python, with the limits stated next to the result. Each project below has a plain-language finding, charts, code you can rerun, and a Limits section that says what the data cannot show.
+I take a public dataset, ask one question teams are interested in  , and answer it in SQL and Python, with the limits stated next to the result. Each project below has a e finding, charts, code you can rerun, and a Limits section that says what the data cannot show.
 
 **Stack:** Python · SQL (SQLite, MySQL, DuckDB) · pandas · statsmodels · scikit-learn · Power BI · Tableau · Excel  
 **Reach me:** [LinkedIn](https://www.linkedin.com/in/sharon-smith-analyst) · smithnaoye@gmail.com · open to relocation
